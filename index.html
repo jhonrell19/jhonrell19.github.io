@@ -31,6 +31,7 @@
         <a href="#skills" data-nav="skills">Skills</a>
         <a href="#projects" data-nav="projects">Projects</a>
         <a href="#journey" data-nav="journey">Journey</a>
+        <a href="#certifications" data-nav="certifications">Certifications</a>
       </nav>
       <div class="header-actions">
         <a class="header-contact" href="#contact">Let's talk <span aria-hidden="true">↗</span></a>
@@ -44,6 +45,7 @@
       <a href="#skills">Skills</a>
       <a href="#projects">Projects</a>
       <a href="#journey">Journey</a>
+      <a href="#certifications">Certifications</a>
       <a href="#contact">Contact</a>
     </nav>
   </header>
@@ -230,6 +232,38 @@
         </div>
       </div>
     </section>
+
+    <!-- CERTIFICATIONS -->
+    <section id="certifications" class="section" aria-labelledby="certifications-title">
+      <div class="container journey-grid">
+        <div class="journey-heading reveal">
+          <div class="eyebrow numbered"><span class="section-number">05</span> / CREDENTIALS</div>
+          <h2 id="certifications-title">Certifications<span class="accent-period">.</span></h2>
+          <p>Coursework and professional learning milestones that support my technical development.</p>
+        </div>
+        <article class="skill-card reveal" style="min-height: 0;">
+          <div class="skill-top"><div class="skill-symbol" aria-hidden="true">✓</div><span class="skill-index">2024</span></div>
+          <span class="journey-type">ORACLE ACADEMY</span>
+          <h3>Java Fundamentals</h3>
+          <p>Award of Course Completion for satisfactory completion of all coursework. Presented to Jhonrell Gestupa on <time datetime="2024-06-19">June 19, 2024</time>.</p>
+          <div class="tag-list"><span>Java</span><span>Programming Fundamentals</span></div>
+          <div id="javaCertificateDocument" hidden style="margin-top: 20px;">
+            <a class="button button-outline" href="assets/java-fundamentals-certificate.pdf" target="_blank" rel="noopener noreferrer">View certificate (PDF) <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+      </div>
+    </section>
+    <script>
+      (() => {
+        const documentLink = document.getElementById('javaCertificateDocument');
+        const certificate = documentLink.querySelector('a');
+        fetch(certificate.href, { method: 'HEAD' }).then(response => {
+          if (response.ok && (response.headers.get('content-type') || '').includes('application/pdf')) {
+            documentLink.hidden = false;
+          }
+        }).catch(() => {});
+      })();
+    </script>
 
     <!-- CONTACT -->
     <section id="contact" class="contact-section" aria-labelledby="contact-title">
